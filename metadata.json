@@ -1,0 +1,6 @@
+{
+  "name": "Arputha Garments - Precision Knitwear Manufacturer & Exporter",
+  "description": "Premier B2B knitwear manufacturing & global garment export portal for Arputha Garments, Tirupur, India. Featuring custom fabric specification sheets, interactive RFQ quote builder, craftsmanship showcase, and product catalog.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
